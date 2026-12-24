@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 590" width="820" height="590" role="img" aria-labelledby="title desc">
+<title id="title">Faceoff success and team winning percentage</title><desc id="desc">Scatterplot of 72 NCAA Division I men's lacrosse teams in 2022–2023 with a positive fitted trend, Pearson r 0.531.</desc>
+<rect width="820" height="590" rx="10" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#243447" font-size="13">
+<text x="38" y="40" font-size="23" font-weight="bold">Faceoff success and team winning percentage</text>
+<text x="38" y="65" fill="#526477" font-size="14">NCAA Division I men's lacrosse | 2022–2023 | 72 teams</text>
+<circle cx="105" cy="88" r="5" fill="#176b87"/><text x="117" y="92">Team</text>
+<line x1="185" x2="213" y1="88" y2="88" stroke="#c46836" stroke-width="3"/><text x="223" y="92">Least-squares fit</text>
+<text x="760" y="92" text-anchor="end" font-weight="bold">r = 0.531 · R² = 0.281</text>
+<line x1="100" x2="100" y1="113" y2="478" stroke="#e2e8f0"/><text x="100" y="505" text-anchor="middle">20%</text><line x1="231.99999999999997" x2="231.99999999999997" y1="113" y2="478" stroke="#e2e8f0"/><text x="231.99999999999997" y="505" text-anchor="middle">30%</text><line x1="364" x2="364" y1="113" y2="478" stroke="#e2e8f0"/><text x="364" y="505" text-anchor="middle">40%</text><line x1="496" x2="496" y1="113" y2="478" stroke="#e2e8f0"/><text x="496" y="505" text-anchor="middle">50%</text><line x1="628" x2="628" y1="113" y2="478" stroke="#e2e8f0"/><text x="628" y="505" text-anchor="middle">60%</text><line x1="759.9999999999999" x2="759.9999999999999" y1="113" y2="478" stroke="#e2e8f0"/><text x="759.9999999999999" y="505" text-anchor="middle">70%</text><line x1="100" x2="760" y1="478" y2="478" stroke="#e2e8f0"/><text x="86" y="482" text-anchor="end">0%</text><line x1="100" x2="760" y1="405" y2="405" stroke="#e2e8f0"/><text x="86" y="409" text-anchor="end">20%</text><line x1="100" x2="760" y1="332" y2="332" stroke="#e2e8f0"/><text x="86" y="336" text-anchor="end">40%</text><line x1="100" x2="760" y1="259" y2="259" stroke="#e2e8f0"/><text x="86" y="263" text-anchor="end">60%</text><line x1="100" x2="760" y1="186" y2="186" stroke="#e2e8f0"/><text x="86" y="190" text-anchor="end">80%</text><line x1="100" x2="760" y1="113" y2="113" stroke="#e2e8f0"/><text x="86" y="117" text-anchor="end">100%</text>
+<line x1="100" x2="760" y1="478" y2="478" stroke="#607080"/><line x1="100" x2="100" y1="113" y2="478" stroke="#607080"/>
+<line x1="185.8" y1="426.30187782914993" x2="672.88" y2="223.9539066560217" stroke="#c46836" stroke-width="3"/>
+<circle cx="551.44" cy="198.77" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Virginia: faceoffs 54.2%, wins 76.5%</title></circle>
+<circle cx="492.04" cy="217.39" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Boston U.: faceoffs 49.7%, wins 71.4%</title></circle>
+<circle cx="496.00" cy="295.50" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>North Carolina: faceoffs 50.0%, wins 50.0%</title></circle>
+<circle cx="555.40" cy="284.91" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>High Point: faceoffs 54.5%, wins 52.9%</title></circle>
+<circle cx="672.88" cy="234.54" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Lehigh: faceoffs 63.4%, wins 66.7%</title></circle>
+<circle cx="451.12" cy="283.45" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Princeton: faceoffs 46.6%, wins 53.3%</title></circle>
+<circle cx="389.08" cy="283.45" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Syracuse: faceoffs 41.9%, wins 53.3%</title></circle>
+<circle cx="563.32" cy="198.77" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Georgetown: faceoffs 55.1%, wins 76.5%</title></circle>
+<circle cx="552.76" cy="220.31" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Utah: faceoffs 54.3%, wins 70.6%</title></circle>
+<circle cx="543.52" cy="204.25" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Jacksonville: faceoffs 53.6%, wins 75.0%</title></circle>
+<circle cx="455.08" cy="158.63" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Notre Dame: faceoffs 46.9%, wins 87.5%</title></circle>
+<circle cx="470.92" cy="214.47" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Delaware: faceoffs 48.1%, wins 72.2%</title></circle>
+<circle cx="436.60" cy="226.88" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Penn St.: faceoffs 45.5%, wins 68.8%</title></circle>
+<circle cx="546.16" cy="295.50" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Quinnipiac: faceoffs 53.8%, wins 50.0%</title></circle>
+<circle cx="529.00" cy="259.00" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Yale: faceoffs 52.5%, wins 60.0%</title></circle>
+<circle cx="630.64" cy="170.67" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Duke: faceoffs 60.2%, wins 84.2%</title></circle>
+<circle cx="626.68" cy="263.38" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Michigan: faceoffs 59.9%, wins 58.8%</title></circle>
+<circle cx="432.64" cy="281.63" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Penn: faceoffs 45.2%, wins 53.8%</title></circle>
+<circle cx="473.56" cy="241.84" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Bellarmine: faceoffs 48.3%, wins 64.7%</title></circle>
+<circle cx="474.88" cy="226.88" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Richmond: faceoffs 48.4%, wins 68.8%</title></circle>
+<circle cx="490.72" cy="234.54" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Johns Hopkins: faceoffs 49.6%, wins 66.7%</title></circle>
+<circle cx="622.72" cy="249.88" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Maryland: faceoffs 59.6%, wins 62.5%</title></circle>
+<circle cx="488.08" cy="210.45" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Cornell: faceoffs 49.4%, wins 73.3%</title></circle>
+<circle cx="540.88" cy="295.50" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Robert Morris: faceoffs 53.4%, wins 50.0%</title></circle>
+<circle cx="583.12" cy="220.31" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Bryant: faceoffs 56.6%, wins 70.6%</title></circle>
+<circle cx="416.80" cy="325.80" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Harvard: faceoffs 44.0%, wins 41.7%</title></circle>
+<circle cx="472.24" cy="275.06" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Marist: faceoffs 48.2%, wins 55.6%</title></circle>
+<circle cx="543.52" cy="234.54" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Villanova: faceoffs 53.6%, wins 66.7%</title></circle>
+<circle cx="571.24" cy="243.31" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Binghamton: faceoffs 55.7%, wins 64.3%</title></circle>
+<circle cx="612.16" cy="321.41" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Brown: faceoffs 58.8%, wins 42.9%</title></circle>
+<circle cx="362.68" cy="393.69" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Bucknell: faceoffs 39.9%, wins 23.1%</title></circle>
+<circle cx="556.72" cy="332.00" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Towson: faceoffs 54.6%, wins 40.0%</title></circle>
+<circle cx="639.88" cy="243.31" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Vermont: faceoffs 60.9%, wins 64.3%</title></circle>
+<circle cx="457.72" cy="272.87" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Stony Brook: faceoffs 47.1%, wins 56.2%</title></circle>
+<circle cx="568.60" cy="269.59" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Drexel: faceoffs 55.5%, wins 57.1%</title></circle>
+<circle cx="365.32" cy="284.91" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Loyola Maryland: faceoffs 40.1%, wins 52.9%</title></circle>
+<circle cx="416.80" cy="272.87" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Siena: faceoffs 44.0%, wins 56.2%</title></circle>
+<circle cx="633.28" cy="234.54" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Denver: faceoffs 60.4%, wins 66.7%</title></circle>
+<circle cx="641.20" cy="198.77" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Army West Point: faceoffs 61.0%, wins 76.5%</title></circle>
+<circle cx="453.76" cy="309.37" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Cleveland St.: faceoffs 46.8%, wins 46.2%</title></circle>
+<circle cx="531.64" cy="269.59" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Rutgers: faceoffs 52.7%, wins 57.1%</title></circle>
+<circle cx="564.64" cy="295.50" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Dartmouth: faceoffs 55.2%, wins 50.0%</title></circle>
+<circle cx="618.76" cy="341.13" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Mercer: faceoffs 59.3%, wins 37.5%</title></circle>
+<circle cx="646.48" cy="295.50" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Mount St. Mary's: faceoffs 61.4%, wins 50.0%</title></circle>
+<circle cx="502.60" cy="337.48" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Hobart: faceoffs 50.5%, wins 38.5%</title></circle>
+<circle cx="518.44" cy="321.41" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Marquette: faceoffs 51.7%, wins 42.9%</title></circle>
+<circle cx="364.00" cy="332.00" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Providence: faceoffs 40.0%, wins 40.0%</title></circle>
+<circle cx="597.64" cy="295.50" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Navy: faceoffs 57.7%, wins 50.0%</title></circle>
+<circle cx="443.20" cy="347.69" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Fairfield: faceoffs 46.0%, wins 35.7%</title></circle>
+<circle cx="420.76" cy="341.13" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Lafayette: faceoffs 44.3%, wins 37.5%</title></circle>
+<circle cx="348.16" cy="241.84" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Air Force: faceoffs 38.8%, wins 64.7%</title></circle>
+<circle cx="654.40" cy="234.54" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Saint Joseph's: faceoffs 62.0%, wins 66.7%</title></circle>
+<circle cx="591.04" cy="347.69" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Hofstra: faceoffs 57.2%, wins 35.7%</title></circle>
+<circle cx="456.40" cy="341.13" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>UAlbany: faceoffs 47.0%, wins 37.5%</title></circle>
+<circle cx="432.64" cy="356.45" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Sacred Heart: faceoffs 45.2%, wins 33.3%</title></circle>
+<circle cx="507.88" cy="411.57" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Colgate: faceoffs 50.9%, wins 18.2%</title></circle>
+<circle cx="530.32" cy="234.54" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Manhattan: faceoffs 52.6%, wins 66.7%</title></circle>
+<circle cx="486.76" cy="332.00" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>VMI: faceoffs 49.3%, wins 40.0%</title></circle>
+<circle cx="569.92" cy="269.59" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Massachusetts: faceoffs 55.6%, wins 57.1%</title></circle>
+<circle cx="435.28" cy="347.69" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Ohio St.: faceoffs 45.4%, wins 35.7%</title></circle>
+<circle cx="494.68" cy="393.69" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>NJIT: faceoffs 49.9%, wins 23.1%</title></circle>
+<circle cx="441.88" cy="253.53" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>UMBC: faceoffs 45.9%, wins 61.5%</title></circle>
+<circle cx="185.80" cy="478.00" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>St. John's: faceoffs 26.5%, wins 0.0%</title></circle>
+<circle cx="569.92" cy="347.69" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Monmouth: faceoffs 55.6%, wins 35.7%</title></circle>
+<circle cx="464.32" cy="429.45" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Canisius: faceoffs 47.6%, wins 13.3%</title></circle>
+<circle cx="437.92" cy="347.69" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>LIU: faceoffs 45.6%, wins 35.7%</title></circle>
+<circle cx="391.72" cy="452.08" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Holy Cross: faceoffs 42.1%, wins 7.1%</title></circle>
+<circle cx="455.08" cy="452.08" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>St. Bonaventure: faceoffs 46.9%, wins 7.1%</title></circle>
+<circle cx="312.52" cy="421.79" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Detroit Mercy: faceoffs 36.1%, wins 15.4%</title></circle>
+<circle cx="294.04" cy="478.00" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>UMass Lowell: faceoffs 34.7%, wins 0.0%</title></circle>
+<circle cx="437.92" cy="425.81" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Hampton: faceoffs 45.6%, wins 14.3%</title></circle>
+<circle cx="365.32" cy="399.89" r="4.8" fill="#176b87" fill-opacity=".72" stroke="#fff" stroke-width=".6"><title>Wagner: faceoffs 40.1%, wins 21.4%</title></circle>
+<text x="430" y="535" text-anchor="middle" font-size="15" font-weight="bold">Faceoff win percentage</text>
+<text x="25" y="296" transform="rotate(-90 25 296)" text-anchor="middle" font-size="15" font-weight="bold">Team win percentage</text>
+<text x="38" y="571" fill="#526477" font-size="12">Source: SCORE Sports Data Repository / NCAA · Association, not causation</text>
+</g></svg>
