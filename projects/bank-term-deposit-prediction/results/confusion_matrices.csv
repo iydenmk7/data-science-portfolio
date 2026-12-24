@@ -1,0 +1,5 @@
+Model,TN,FP,FN,TP
+Logistic (Base),7232,78,761,167
+Logistic (Full),7219,91,725,203
+Tree (Base),7195,115,719,209
+Tree (Full),7204,106,697,231
